@@ -3,9 +3,9 @@ import { TrendingUp, PieChart, Shield, Users } from "lucide-react";
 const services = [
   {
     icon: TrendingUp,
-    title: "Planejamento Financeiro",
+    title: "Terceirização Financeira",
     description:
-      "Estratégias personalizadas para maximizar seus investimentos e alcançar seus objetivos financeiros.",
+      "Gestão das rotinas financeiras da empresa, com controle de contas e fluxo de caixa para decisões mais estratégicas.",
   },
   {
     icon: PieChart,
@@ -15,15 +15,15 @@ const services = [
   },
   {
     icon: Shield,
-    title: "Gestão de Riscos",
+    title: "Administração de Imóveis",
     description:
-      "Proteção do seu patrimônio com estratégias eficazes de mitigação de riscos financeiros.",
+      "Gestão financeira e administrativa de imóveis, com controle de receitas, despesas e contratos.",
   },
   {
     icon: Users,
-    title: "Consultoria Corporativa",
+    title: "Consultoria Financeira PJ e PF",
     description:
-      "Soluções empresariais completas para otimizar fluxo de caixa e melhorar resultados.",
+      "Consultoria financeira para pessoas físicas e empresas, com planejamento e organização das finanças.",
   },
 ];
 

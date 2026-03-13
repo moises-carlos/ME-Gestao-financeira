@@ -53,7 +53,7 @@ export function About() {
           <div className="order-2 lg:order-1">
             <h3 className="text-white text-3xl mb-6">Nossa História</h3>
             <p className="text-white mb-4 leading-relaxed">
-              A M&E gestão financeiRa nasce com o
+              A M&E gestão financeira nasce com o
               propósito de trazer clareza, organização e segurança
               financeira para empresas que desejam crescer de
               forma estruturada.
